@@ -1,0 +1,12 @@
+# Dépendances Python tierces pour le superviseur HIL (dossier hil_pc/)
+# Scripts concernés : boucle_HIL_com.py, verification_hil.py, trace_courbes_hil.py
+#
+# Installation :
+#   pip install -r requirements.txt
+#
+# Note : Les autres modules utilisés dans le projet (struct, time, math, os, typing)
+# font partie de la bibliothèque standard de Python (>= 3.9) et ne nécessitent
+# aucune installation supplémentaire.
+
+pyserial>=3.5      # Communication UART temps réel avec la carte STM32 Nucleo
+matplotlib>=3.7.0  # Tracé des courbes et export automatique des rapports PDF (PdfPages)
